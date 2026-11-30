@@ -11,7 +11,7 @@ $$
 \quad
 \color{#C9C9A2}{\textsf{𝓵𝓸𝓿𝓮 at}}
 \quad
-\color{#A9BDA0}{\textsf{𝓯irst sight?}}
+\color{#A9BDA0}{\textsf{𝓯𝓲𝓻st 𝓼𝓲𝓰𝓱𝓽?}}
 $$
 $$
 \color{#E8C99A}{\textsf{𝓓o you}}
