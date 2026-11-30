@@ -3,29 +3,21 @@
     <img src="https://github.com/user-attachments/assets/b4135f7b-1d77-404f-8397-16a286063cb0" width="400">
   </a>
 </p>
-
 $$
-\color{#D8C5A0}{\textsf{𝑜𝑛𝑒 𝑘𝑖𝑠𝑠, 𝑡ℎ𝑒𝑛 𝑤𝑒 𝑓𝑢𝑐𝑘𝑖𝑛𝑔}}
+\color{#F1D5A8}{\textsf{Do you}}
+\quad
+\color{#E6BD91}{\textsf{believe in}}
+\quad
+\color{#C9C9A2}{\textsf{love at}}
+\quad
+\color{#A9BDA0}{\textsf{first sight?}}
 $$
-
 $$
-\color{#A9C7B5}{\textsf{𝐼 𝑗𝑢𝑠𝑡 𝑐𝑎𝑛'𝑡 𝑔𝑒𝑡 𝑒𝑛𝑜𝑢𝑔ℎ} }
-$$
-
-$$
-\color{#B8A6CE}{\textsf{𝑃𝑢𝑡 𝑖𝑡 𝑜𝑛 𝑚𝑒, 𝑇ℎ𝑎𝑡'𝑠 𝑡ℎ𝑒 𝑏𝑒𝑠𝑡 𝑝𝑎𝑟𝑡}}
-$$
-
-$$
-\color{#B8A6CE}{\textsf{𝐵𝑎𝑏𝑦, 𝑡ℎ𝑒 𝑡𝑟𝑢𝑠𝑡}}
-$$
-
-$$
-\color{#8FC6B5}{\textsf{𝑇𝑟𝑢𝑠𝑡 𝑚𝑒, 𝐼 𝑔𝑜𝑡 𝑛𝑜𝑡ℎ𝑖𝑛' 𝑓𝑜𝑟 𝑦𝑜𝑢}}
-$$
-
-$$
-\color{#D8C5A0}{\textsf{𝑂𝑡ℎ𝑒𝑟 𝑡ℎ𝑎𝑛 𝑙𝑜𝑣𝑒}}
+\color{#E8C99A}{\textsf{Do you}}
+\quad
+\color{#C9C9A2}{\textsf{believe in}}
+\quad
+\color{#8FA994}{\textsf{fate?}}
 $$
 <p align="center">
   <a href="https://rentry.co/dawnsummer/">
