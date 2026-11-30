@@ -5,16 +5,16 @@
 </p>
 
 $$
-\color{#F1D5A8}{\textsf{𝓓o you}}
+\color{#F1D5A8}{\textsf{𝓓o уσυ}}
 \quad
-\color{#E6BD91}{\textsf{𝓑elieve in}}
+\color{#E6BD91}{\textsf{𝓑elieve 𝑖𝑛}}
 \quad
 \color{#C9C9A2}{\textsf{𝓵𝓸𝓿𝓮 𝑎𝑡}}
 \quad
 \color{#A9BDA0}{\textsf{𝓯𝓲𝓻st 𝓼𝓲𝓰𝓱𝓽?}}
 $$
 $$
-\color{#E8C99A}{\textsf{𝓓o you}}
+\color{#E8C99A}{\textsf{𝓓o уσυ}}
 \quad
 \color{#C9C9A2}{\textsf{𝓑elieve 𝑖𝑛}}
 \quad
