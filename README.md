@@ -9,14 +9,14 @@ $$
 \quad
 \color{#E6BD91}{\textsf{𝓑elieve in}}
 \quad
-\color{#C9C9A2}{\textsf{𝓵𝓸𝓿𝓮 at}}
+\color{#C9C9A2}{\textsf{𝓵𝓸𝓿𝓮 𝑎𝑡}}
 \quad
 \color{#A9BDA0}{\textsf{𝓯𝓲𝓻st 𝓼𝓲𝓰𝓱𝓽?}}
 $$
 $$
 \color{#E8C99A}{\textsf{𝓓o you}}
 \quad
-\color{#C9C9A2}{\textsf{𝓑elieve in}}
+\color{#C9C9A2}{\textsf{𝓑elieve 𝑖𝑛}}
 \quad
 \color{#8FA994}{\textsf{𝓯𝓪𝓽𝓮?}}
 $$
