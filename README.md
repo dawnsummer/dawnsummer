@@ -5,7 +5,7 @@
 </p>
 
 $$
-\color{#F1D5A8}{\textsf{Do you}}
+\color{#F1D5A8}{\textsf{𝓓o you}}
 \quad
 \color{#E6BD91}{\textsf{believe in}}
 \quad
@@ -14,7 +14,7 @@ $$
 \color{#A9BDA0}{\textsf{first sight?}}
 $$
 $$
-\color{#E8C99A}{\textsf{Do you}}
+\color{#E8C99A}{\textsf{𝓓o you}}
 \quad
 \color{#C9C9A2}{\textsf{believe in}}
 \quad
