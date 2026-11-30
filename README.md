@@ -3,6 +3,7 @@
     <img src="https://github.com/user-attachments/assets/b4135f7b-1d77-404f-8397-16a286063cb0" width="400">
   </a>
 </p>
+
 $$
 \color{#F1D5A8}{\textsf{Do you}}
 \quad
@@ -19,6 +20,7 @@ $$
 \quad
 \color{#8FA994}{\textsf{fate?}}
 $$
+
 <p align="center">
   <a href="https://rentry.co/dawnsummer/">
     <img src="https://github.com/user-attachments/assets/6310d35b-9c8f-4e10-ad9a-9d78b9d765b1" width="400">
