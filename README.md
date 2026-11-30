@@ -7,18 +7,18 @@
 $$
 \color{#F1D5A8}{\textsf{𝓓o you}}
 \quad
-\color{#E6BD91}{\textsf{believe in}}
+\color{#E6BD91}{\textsf{𝓑elieve in}}
 \quad
-\color{#C9C9A2}{\textsf{love at}}
+\color{#C9C9A2}{\textsf{𝓵𝓸𝓿𝓮 at}}
 \quad
-\color{#A9BDA0}{\textsf{first sight?}}
+\color{#A9BDA0}{\textsf{𝓯irst sight?}}
 $$
 $$
 \color{#E8C99A}{\textsf{𝓓o you}}
 \quad
-\color{#C9C9A2}{\textsf{believe in}}
+\color{#C9C9A2}{\textsf{𝓑elieve in}}
 \quad
-\color{#8FA994}{\textsf{fate?}}
+\color{#8FA994}{\textsf{𝓯𝓪𝓽𝓮?}}
 $$
 
 <p align="center">
