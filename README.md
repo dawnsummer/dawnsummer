@@ -30,6 +30,7 @@ $$
   <a href="https://guns.lol/forgottenjune">
     <img src="https://github.com/user-attachments/assets/4fd9be59-3224-4d1a-8ad4-a251485edbcd" width="400">
   </a>
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/da6ac01b-d598-4bf3-9cdd-1d6dca2ae3df" width="500">
+  </a>
 </p>
-     ︶⏝    ַ         ۪     ֹ     ✿︎̷
-  ƙιt͟t͟e͟n͟    ֹ     🌸⃞       ࣭     ࿐               @fυshιιx        小さな太陽~     
