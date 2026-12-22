@@ -35,5 +35,5 @@ $$
   </a>
 </p>
 <p align="center">
-  <a href="https://blueafterglow.atabook.org/?page=1">
-    <img src="https://github.com/user-attachments/assets/c92900f5-0840-4db8-9d01-f5ca5d3eec98" width="400">
+  <a href="https://github.com/lxifng">
+    <img src="https://github.com/user-attachments/assets/d44fb8d0-65f6-44d6-95d5-8c3522c9094f" width="400">
