@@ -34,3 +34,6 @@ $$
     <img src="https://github.com/user-attachments/assets/da6ac01b-d598-4bf3-9cdd-1d6dca2ae3df" width="500">
   </a>
 </p>
+<p align="center">
+  <a href="https://blueafterglow.atabook.org/?page=1">
+    <img src="https://github.com/user-attachments/assets/7100efa9-a870-4e39-ac52-fe86fcbc50c1" width="400">
