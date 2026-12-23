@@ -28,7 +28,7 @@ $$
 </p>
 <p align="center">
   <a href="https://guns.lol/forgottenjune">
-    <img src="https://github.com/user-attachments/assets/c656949d-858c-4d52-a5e3-444d9331d10e" width="300">
+    <img src="https://github.com/user-attachments/assets/2c0ec6ed-5818-4fad-91ac-de98dbbd6205" width="300">
   </a>
 <p align="center">
     <img src="https://github.com/user-attachments/assets/da6ac01b-d598-4bf3-9cdd-1d6dca2ae3df" width="500">
