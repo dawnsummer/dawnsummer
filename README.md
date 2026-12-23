@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://blueafterglow.atabook.org/?page=1">
-    <img src="https://github.com/user-attachments/assets/a49585ca-27f5-414e-89a0-0b9e31cbe211" width="300">
+    <img src="https://github.com/user-attachments/assets/173d0627-e05c-4089-a0a2-ce621096ecac" width="300">
   </a>
 </p>
 
@@ -23,12 +23,12 @@ $$
 
 <p align="center">
   <a href="https://rentry.co/dawnsummer/">
-    <img src="https://github.com/user-attachments/assets/0cbf60b5-5e8a-4b50-94ac-808f2a4a3714" width="250">
+    <img src="https://github.com/user-attachments/assets/71cba7ee-4a4f-4383-be19-60454a9c55a8" width="250">
   </a>
 </p>
 <p align="center">
   <a href="https://guns.lol/forgottenjune">
-    <img src="https://github.com/user-attachments/assets/f6a83a00-9b4e-4908-994f-68de89c16ebb" width="300">
+    <img src="https://github.com/user-attachments/assets/c656949d-858c-4d52-a5e3-444d9331d10e" width="300">
   </a>
 <p align="center">
     <img src="https://github.com/user-attachments/assets/da6ac01b-d598-4bf3-9cdd-1d6dca2ae3df" width="500">
@@ -36,4 +36,4 @@ $$
 </p>
 <p align="center">
   <a href="https://github.com/lxifng">
-    <img src="https://github.com/user-attachments/assets/d44fb8d0-65f6-44d6-95d5-8c3522c9094f" width="400">
+    <img src="https://github.com/user-attachments/assets/c656949d-858c-4d52-a5e3-444d9331d10e" width="400">
