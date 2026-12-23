@@ -23,7 +23,7 @@ $$
 
 <p align="center">
   <a href="https://rentry.co/dawnsummer/">
-    <img src="https://github.com/user-attachments/assets/71cba7ee-4a4f-4383-be19-60454a9c55a8" width="250">
+    <img src="https://github.com/user-attachments/assets/cac0f39d-91e0-4978-a7af-1554cd9f87c2" width="350">
   </a>
 </p>
 <p align="center">
