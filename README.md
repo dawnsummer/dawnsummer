@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://blueafterglow.atabook.org/?page=1">
-    <img src="https://github.com/user-attachments/assets/b4135f7b-1d77-404f-8397-16a286063cb0" width="400">
+    <img src="https://github.com/user-attachments/assets/a49585ca-27f5-414e-89a0-0b9e31cbe211" width="300">
   </a>
 </p>
 
@@ -23,12 +23,12 @@ $$
 
 <p align="center">
   <a href="https://rentry.co/dawnsummer/">
-    <img src="https://github.com/user-attachments/assets/6310d35b-9c8f-4e10-ad9a-9d78b9d765b1" width="400">
+    <img src="https://github.com/user-attachments/assets/0cbf60b5-5e8a-4b50-94ac-808f2a4a3714" width="250">
   </a>
 </p>
 <p align="center">
   <a href="https://guns.lol/forgottenjune">
-    <img src="https://github.com/user-attachments/assets/4fd9be59-3224-4d1a-8ad4-a251485edbcd" width="400">
+    <img src="https://github.com/user-attachments/assets/f6a83a00-9b4e-4908-994f-68de89c16ebb" width="300">
   </a>
 <p align="center">
     <img src="https://github.com/user-attachments/assets/da6ac01b-d598-4bf3-9cdd-1d6dca2ae3df" width="500">
