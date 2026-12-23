@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://blueafterglow.atabook.org/?page=1">
-    <img src="https://github.com/user-attachments/assets/cc22b890-f238-4b44-9f02-7a302049ba3c" width="300">
+    <img src="https://github.com/user-attachments/assets/cc22b890-f238-4b44-9f02-7a302049ba3c" width="270">
   </a>
 </p>
 
